@@ -1,0 +1,43 @@
+{
+  "created_at": "2026-12-13 01:24:35",
+  "config": {
+    "sizes": [
+      100,
+      1000,
+      10000,
+      100000,
+      1000000
+    ],
+    "algorithms": [
+      "Traditional Algorithm",
+      "Standard Sieve",
+      "Linear Sieve"
+    ],
+    "functions": [
+      "Prime Status"
+    ],
+    "repetitions": 5,
+    "warmup": 1,
+    "time_budget_s": 900.0,
+    "memory_measured_separately": true,
+    "gc_disabled_during_timing": true
+  },
+  "system": {
+    "Recorded at": "2026-12-13 01:24:34",
+    "Operating system": "Windows 11 (10.0.26300)",
+    "Machine": "AMD64",
+    "Processor": "Intel64 Family 6 Model 165 Stepping 2, GenuineIntel",
+    "Logical CPU cores": "8",
+    "Python": "CPython 3.14.7",
+    "Python build": "tags/v3.14.7:823f032 Aug  5 2026 10:51:32",
+    "Physical CPU cores": "4",
+    "Total RAM": "7.8 GiB",
+    "CPU max frequency": "2496 MHz",
+    "numpy version": "2.5.5",
+    "pandas version": "3.1.2",
+    "plotly version": "7.2.0",
+    "streamlit version": "1.68.0",
+    "Timer": "time.perf_counter()",
+    "Timer resolution": "1.0e-07 s"
+  }
+}

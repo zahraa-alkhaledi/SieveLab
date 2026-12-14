@@ -1,0 +1,6 @@
+n,algorithms_compared,identical,prime_count,details
+100,"Traditional Algorithm, Standard Sieve, Linear Sieve",True,25,All outputs identical
+1000,"Traditional Algorithm, Standard Sieve, Linear Sieve",True,168,All outputs identical
+10000,"Traditional Algorithm, Standard Sieve, Linear Sieve",True,1229,All outputs identical
+100000,"Traditional Algorithm, Standard Sieve, Linear Sieve",True,9592,All outputs identical
+1000000,"Traditional Algorithm, Standard Sieve, Linear Sieve",True,78498,All outputs identical
