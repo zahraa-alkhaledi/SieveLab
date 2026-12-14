@@ -39,5 +39,7 @@ if errorlevel 1 (
 )
 
 echo [3/3] Starting SieveLab at http://localhost:8501  (press Ctrl+C to stop)
+REM Open the browser a few seconds after the server starts
+start "" cmd /c "timeout /t 5 /nobreak >nul & start http://localhost:8501"
 streamlit run app.py
 pause
